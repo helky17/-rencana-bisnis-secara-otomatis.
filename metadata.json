@@ -1,0 +1,6 @@
+{
+  "name": "Business Plan Generator",
+  "description": "A professional business plan generator designed for students and MSMEs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
